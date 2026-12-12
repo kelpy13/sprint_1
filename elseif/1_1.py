@@ -5,5 +5,3 @@ if pass1 == pass2:
     print("Пароль принят")
 else:
     print("Пароль не принят")
-
-    print("___")
